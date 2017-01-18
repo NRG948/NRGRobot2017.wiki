@@ -2,9 +2,9 @@ Welcome to the NRGRobot2017 wiki!
 
 Team NRG948 located in: Newport High School, Bellevue, Washington, 
 
-Programming Leadership: Mayank, DJ, Avi, Chuwei, Tejas
+Programming Leadership: Mayank (VP), DJ, Avi, Chuwei, Tejas
 
-We participate in the First Robotics Competition [(FRC)](http://www.firstinspires.org/robotics/frc) and this years challenge is named Steamworks, where your goal is to put fuel in a boiler and place gears on an airship to help your airship be the best prepared to launch. Tasks include shooting balls into a lower and higher goal, placing gears on airship lifts, and having your robot climb up to the top of a rope and light up the pad at the top.
+We are participating in the 2017 First Robotics Competition (http://www.firstinspires.org/robotics/frc), FIRST Steamworks!Our goals include putting fuel (balls) in a boiler and placing gears on an airship. Our tasks include shooting balls into a low goal and high goal, placing gears on the airship lifts, and having our robot climb up to the top of the rope and light up the touchpad. The most prepared airship at the end of the match, WINS!
 
 
 
