@@ -1,4 +1,3 @@
-[FIRST Streamworks](http://www.firstinspires.org/robotics/frc/game-and-season)
 Welcome to the NRGRobot2017 wiki!
 
 Team NRG948 located in: Newport High School, Bellevue, Washington, 
