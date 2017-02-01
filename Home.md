@@ -1,6 +1,6 @@
 Welcome to the NRGRobot2017 wiki!
 
-Team NRG948 located in: Newport High School, Bellevue, Washington, 
+Team NRG948 located in: [Newport High School](https://www.bsd405.org/nhs/), Bellevue, Washington, 
 
 Programming Leadership: Mayank (VP), DJ, Avi, Chuwei, Tejas
 
